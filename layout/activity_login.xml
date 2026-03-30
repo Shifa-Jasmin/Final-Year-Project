@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/loginCard"
+        android:layout_width="365dp"
+        android:layout_height="573dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/card_background"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="283dp"
+            android:layout_height="74dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Tap images in your&#10;password order"
+            android:textColor="@color/buttonColor"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:id="@+id/imageGrid"
+            android:layout_width="wrap_content"
+            android:layout_height="321dp"
+            android:layout_gravity="center"
+            android:columnCount="2"
+            android:rowCount="3"
+            android:useDefaultMargins="true">
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img1"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image1" />
+                <TextView android:id="@+id/num1"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img2"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image2" />
+                <TextView android:id="@+id/num2"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img3"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image3" />
+                <TextView android:id="@+id/num3"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img4"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image4" />
+                <TextView android:id="@+id/num4"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img5"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image5" />
+                <TextView android:id="@+id/num5"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+            <FrameLayout>
+                <ImageView android:id="@+id/img6"
+                    android:layout_width="95dp" android:layout_height="95dp"
+                    android:padding="6dp" android:src="@drawable/image6" />
+                <TextView android:id="@+id/num6"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textColor="@color/buttonColor"
+                    android:textSize="24sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+
+        </GridLayout>
+
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="194dp"
+            android:layout_height="65dp"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/buttonColor"
+            android:text="Login"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/forgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="31dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Forgot Password?"
+            android:textColor="@color/buttonColor"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</RelativeLayout>
